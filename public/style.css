@@ -1,0 +1,40 @@
+
+*{
+  background-color: rgb(86, 173, 245);
+  text-align: center;
+  align-items: center;
+}
+
+#email{
+  background-color: aliceblue;
+  border-radius: 10px;
+}
+
+#name{
+  border-radius: 10px;
+  background-color: aliceblue;
+
+}
+
+
+
+body {
+  font-family: Arial;
+  padding: 20px;
+ 
+}
+
+input,
+button {
+  margin: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul {
+  margin: 10px 0;
+}
+
